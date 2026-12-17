@@ -7,7 +7,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,25:00008b,50:0047ff,75:00008b,100:050510&height=320&section=header&text=D%20SAI%20SRI%20HARSHIT&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Cyber%20Security%20Engineer%20%7C%20AI%20Developer%20%7C%20Quantum%20Computing%20Explorer&descAlignY=60&descSize=20&descColor=aad4ff"/>
 
 </div>
-
 <!-- ========================================================= -->
 <!--                     TYPING ANIMATION                      -->
 <!-- ========================================================= -->
